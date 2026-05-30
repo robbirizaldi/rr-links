@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:
+    radial-gradient(circle at top left,#232323,#0e0e0f 40%),
+    radial-gradient(circle at bottom right,#1b1b1b,#080808 50%);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:white;
+}
+
+.container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.glass-card{
+    width:100%;
+    max-width:520px;
+    padding:42px;
+    border-radius:34px;
+
+    background:rgba(255,255,255,0.06);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(16px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.45);
+}
+
+.profile-wrapper{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+    border-radius:28px;
+    border:2px solid rgba(255,255,255,.15);
+}
+
+.name{
+    text-align:center;
+    font-weight:700;
+    font-size:2rem;
+}
+
+.subtitle{
+    text-align:center;
+    color:#d1d1d1;
+    margin-top:8px;
+}
+
+.mini-text{
+    display:block;
+    text-align:center;
+    color:#8f8f8f;
+    margin-bottom:35px;
+}
+
+.links-wrapper{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.link-btn{
+    text-decoration:none;
+    color:white;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 22px;
+    border-radius:20px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.07);
+
+    transition:.25s ease;
+}
+
+.link-btn:hover{
+    transform:translateY(-3px);
+    color:white;
+
+    background:rgba(255,255,255,.09);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.35);
+}
+
+.link-btn:active{
+    transform:scale(.98);
+}
+
+.link-btn i:first-child{
+    margin-right:12px;
+    font-size:1.1rem;
+}
+
+.bg-blur{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(100px);
+    opacity:.12;
+}
+
+.blur-1{
+    width:260px;
+    height:260px;
+    background:white;
+    top:-60px;
+    left:-60px;
+}
+
+.blur-2{
+    width:300px;
+    height:300px;
+    background:#666;
+    bottom:-80px;
+    right:-80px;
+}
+
+@media(max-width:600px){
+
+    .glass-card{
+        padding:28px;
+        border-radius:28px;
+    }
+
+    .name{
+        font-size:1.6rem;
+    }
+}
